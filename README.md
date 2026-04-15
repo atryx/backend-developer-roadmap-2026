@@ -1,4 +1,4 @@
-<!-- GitAds-Verify: REPLACE_WITH_GITADS_CODE -->
+<!-- GitAds-Verify: ZT66383ZRLHZIS65SBSJKS9CT5AZKLCM -->
 
 # Backend Developer Roadmap 2026
 
