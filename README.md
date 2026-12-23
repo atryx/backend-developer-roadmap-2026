@@ -154,6 +154,8 @@ Pick one and go deep:
 
 > 📘 See also: [postgres-vs-mysql](https://github.com/atryx/postgres-vs-mysql) | [sql-joins-cheatsheet](https://github.com/atryx/sql-joins-cheatsheet)
 
+> 📘 Practice (intermediate): [SQL interview questions](https://github.com/mrZedov/mentaro-interview-questions/blob/main/sql/README.md) — joins, window functions, aggregation pitfalls, and indexing.
+
 ### NoSQL Databases
 
 | Database | Type | When to Use |
@@ -194,6 +196,8 @@ Pick one and go deep:
 - [ ] Error response format (RFC 7807 Problem Details)
 - [ ] HATEOAS (know what it is, skip implementing it)
 - [ ] OpenAPI / Swagger documentation
+
+> 📘 Practice (intermediate): [REST API interview questions](https://github.com/mrZedov/mentaro-interview-questions/blob/main/rest-api/README.md) — idempotency, pagination, caching, and authorization.
 
 ### GraphQL
 
@@ -265,6 +269,8 @@ Pick one and go deep:
 
 > 📘 See also: [docker-cheatsheet](https://github.com/atryx/docker-cheatsheet) | [docker-vs-podman](https://github.com/atryx/docker-vs-podman)
 
+> 📘 Practice (intermediate): [Docker interview questions](https://github.com/mrZedov/mentaro-interview-questions/blob/main/docker/README.md) — image layers, builds, networking, and troubleshooting.
+
 ### CI/CD ⭐
 
 - [ ] GitHub Actions (most common in 2026)
@@ -306,6 +312,8 @@ Pick one and go deep:
 - [ ] Horizontal Pod Autoscaler
 - [ ] Helm charts
 - [ ] **Don't use K8s unless you have 10+ services and a platform team**
+
+> 📘 Practice (intermediate/advanced): [Kubernetes interview questions](https://github.com/mrZedov/mentaro-interview-questions/blob/main/kubernetes/README.md) — health probes, scheduling, and rollouts.
 
 ---
 
@@ -352,6 +360,8 @@ Practice designing these systems:
 - [ ] Search autocomplete
 - [ ] Distributed cache
 
+> 📘 Practice (advanced): [System design interview questions](https://github.com/mrZedov/mentaro-interview-questions/blob/main/system-design/README.md) — requirements, partitioning, replication, and reliability trade-offs.
+
 ---
 
 ## Phase 7: Advanced Topics (18-24 months)
@@ -370,6 +380,8 @@ Practice designing these systems:
 - [ ] Alerting (PagerDuty, Opsgenie)
 - [ ] SLIs, SLOs, SLAs
 - [ ] Error budgets
+
+> 📘 Practice (advanced): [OpenTelemetry interview questions](https://github.com/mrZedov/mentaro-interview-questions/blob/main/opentelemetry/README.md) — context propagation, traces, and sampling.
 
 ### Performance Optimization
 
